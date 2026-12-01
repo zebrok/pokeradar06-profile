@@ -1,0 +1,43 @@
+{
+    "ucp": {
+        "version": "2026-08-25",
+        "services": {},
+        "payment_handlers": {},
+        "capabilities": {
+            "dev.ucp.shopping.catalog.search": [
+                {
+                    "version": "2026-08-25"
+                }
+            ],
+            "dev.ucp.shopping.catalog.lookup": [
+                {
+                    "version": "2026-08-25"
+                }
+            ],
+            "dev.shopify.catalog": [
+                {
+                    "version": "2026-08-25"
+                }
+            ]
+        }
+    },
+    "keys": [
+        {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "oTllUbFNEUQJO6hzq7XFFOpB03NDnsL216JRpvOPleg",
+            "y": "Yqa7J8_Yp2JRS1U3vZgf4GoesLXbBsUi4H-PeAQPLlo",
+            "kid": "pokeradar06-ucp-01",
+            "use": "sig",
+            "alg": "ES256"
+        },
+        {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "yulETbWrRhgsbspUkAOnjNbmJapUajQ-rYXsfR8tMsg",
+            "kid": "V_E0xgPsKIP-_5YxfA34u12ycLu9Gl7BB9Z_dMU2fp4",
+            "use": "sig",
+            "alg": "EdDSA"
+        }
+    ]
+}
